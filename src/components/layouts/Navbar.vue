@@ -19,6 +19,8 @@
 
 <style>
 .navbar__container {
+  position: sticky;
+  top: 0;
   width: 100%;
   height: 10vh;
   display: flex;
@@ -27,6 +29,7 @@
   justify-content: space-between;
   background-color: #fff;
   box-shadow: 0px 4px 10px 0px rgba(0, 0, 0, 0.05);
+  z-index: 100;
 }
 
 .navbar__container img {

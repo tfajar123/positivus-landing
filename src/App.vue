@@ -1,11 +1,10 @@
 <script setup>
-import Navbar from './components/Navbar.vue';
-import Landing from './page/Landing.vue';
+import Navbar from './components/layouts/Navbar.vue';
 </script>
 
 <template>
   <Navbar />
-  <Landing />
+  <router-view></router-view>
 </template>
 
 <style scoped></style>

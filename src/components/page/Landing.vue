@@ -45,7 +45,7 @@
 </template>
 
 <script setup>
-import Card from '@/components/Card.vue';
+import Card from '@/components/layouts/Card.vue';
 </script>
 
 <style>
@@ -55,7 +55,6 @@ import Card from '@/components/Card.vue';
 }
 .landing__section {
   display: flex;
-  padding-top: 3rem;
   width: 100%;
   height: 70vh auto;
   align-items: center;
@@ -124,11 +123,11 @@ import Card from '@/components/Card.vue';
     font-size: 4rem;
   }
   .left__side p {
-    font-size: 0.8rem;
+    font-size: 1.2rem;
   }
   .left__side button {
-    padding: 0.6rem 1.5rem;
-    font-size: 0.8rem;
+    padding: 1rem 2rem;
+    font-size: 1rem;
   }
   .right__side img {
     transform: scale(0.6);
@@ -153,8 +152,15 @@ import Card from '@/components/Card.vue';
 }
 
 @media (max-width: 400px) {
+  .container {
+    padding: 1rem;
+  }
   .left__side h1 {
-    font-size: 2rem;
+    font-size: 2.2rem;
+  }
+  .left__side p {
+    padding-top: 1rem;
+    font-size: 1rem;
   }
 }
 
@@ -172,6 +178,21 @@ import Card from '@/components/Card.vue';
   transform: scale(1.2);
 }
 
+@media (max-width: 1100px) {
+  .company__section img {
+    transform: scale(1);
+  }
+}
+
+@media (max-width: 750px) {
+  .company__section {
+    margin-top: 0;
+  }
+  .company__section img {
+    transform: scale(1);
+  }
+}
+
 .services__section {
   display: flex;
   flex-direction: column;
@@ -180,7 +201,7 @@ import Card from '@/components/Card.vue';
 }
 
 .description {
-  width: 55%;
+  width: 100%;
   display: flex;
   align-items: center;
   gap: 2rem;
@@ -199,9 +220,26 @@ import Card from '@/components/Card.vue';
 }
 
 .card__wrapper {
-  width: 100%;
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 2rem;
+}
+
+@media (max-width: 1100px) {
+  .card__wrapper {
+    grid-template-columns: repeat(1, 1fr);
+  }
+  .description h1 {
+    font-size: 2.5rem;
+  }
+  .description p {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .description {
+    flex-direction: column;
+  }
 }
 </style>
